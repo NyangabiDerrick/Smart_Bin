@@ -1,0 +1,578 @@
+2026-04-25 16:15:08,565 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:11,566 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:14,567 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:17,568 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:20,569 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:23,570 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:26,571 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:29,572 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:32,573 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:35,574 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:38,575 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:41,580 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:44,581 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:47,582 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:50,583 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:53,584 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:56,585 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:15:59,586 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:02,587 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:05,587 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:08,588 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:11,589 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:14,590 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:17,591 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:20,592 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:23,593 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:26,594 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:16:29,595 [WARNING] Connection failed: [Errno 2] could not open port /dev/ttyACM0: [Errno 2] No such file or directory: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:44:52,154 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:44:55,155 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:44:58,157 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:01,158 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:04,159 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:07,160 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:10,161 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:13,162 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:16,163 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:19,164 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:22,165 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:25,166 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:28,167 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:31,168 [WARNING] Connection failed: [Errno 16] could not open port /dev/ttyACM0: [Errno 16] Device or resource busy: '/dev/ttyACM0'. Retrying in 3s...
+2026-04-25 16:45:36,171 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 16:45:36,172 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 16:46:18,075 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 16:46:18,076 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 16:47:06,253 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:06,355 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:06,456 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:06,557 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:06,658 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:11,687 [INFO] No motion detected — closing lid.
+2026-04-25 16:47:22,548 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:22,649 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:22,751 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:22,852 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:22,953 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:23,054 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:23,156 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:23,257 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:24,566 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:24,667 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:24,769 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:24,870 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:24,971 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:25,073 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:25,174 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:25,275 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:25,376 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:28,192 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:28,294 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:28,395 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:28,496 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:28,598 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:28,699 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:28,800 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:28,901 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:29,003 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:29,104 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:29,205 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:29,608 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:29,709 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:29,810 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:34,839 [INFO] No motion detected — closing lid.
+2026-04-25 16:47:48,431 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:48,533 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:48,635 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:48,736 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:48,838 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:49,242 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:49,343 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:49,445 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:49,546 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:49,648 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:49,749 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:49,851 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:49,952 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,054 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,156 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,358 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,459 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,561 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,662 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,764 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,865 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:50,966 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,071 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,173 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,276 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,390 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,494 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,596 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,697 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,798 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:51,899 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,000 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,102 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,203 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,304 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,406 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,507 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,608 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,709 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,811 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:52,912 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,013 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,114 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,216 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,317 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,418 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,520 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,621 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,722 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,823 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:53,925 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,026 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,127 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,228 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,330 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,431 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,532 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,633 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,736 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,839 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:54,941 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,042 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,143 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,244 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,346 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,447 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,548 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,649 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,751 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,852 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:55,954 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,055 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,156 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,258 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,360 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,461 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,563 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,664 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,765 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,867 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:56,968 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,069 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,171 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,273 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,374 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,476 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,578 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,679 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,780 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,881 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:57,983 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,084 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,185 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,287 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,388 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,490 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,591 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,693 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,794 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,896 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:58,997 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,099 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,200 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,302 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,404 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,505 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,606 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,708 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,809 [INFO] Motion detected — opening lid.
+2026-04-25 16:47:59,911 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,012 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,113 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,215 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,316 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,417 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,519 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,620 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,722 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,823 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:00,924 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,026 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,128 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,229 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,330 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,431 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,533 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,634 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,735 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,837 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:01,938 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,039 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,141 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,243 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,345 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,446 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,548 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,649 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,751 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,852 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:02,954 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,055 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,157 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,259 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,360 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,461 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,562 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,664 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,765 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,867 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:03,968 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,069 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,171 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,272 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,374 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,475 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,577 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,678 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,779 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,881 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:04,982 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:10,018 [INFO] No motion detected — closing lid.
+2026-04-25 16:48:47,252 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:47,354 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:47,455 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:47,556 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:47,658 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:47,760 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:47,863 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:48,173 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:48,276 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:48,379 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:53,418 [INFO] No motion detected — closing lid.
+2026-04-25 16:48:55,412 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:55,515 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:55,618 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:55,721 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:55,824 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:55,926 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:56,030 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:56,132 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:56,235 [INFO] Motion detected — opening lid.
+2026-04-25 16:48:56,338 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:01,399 [INFO] No motion detected — closing lid.
+2026-04-25 16:49:16,242 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:16,345 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:16,448 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:16,551 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:16,655 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:16,757 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:16,859 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:16,962 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:17,065 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:17,168 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:17,270 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:17,373 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:17,476 [INFO] Motion detected — opening lid.
+2026-04-25 16:49:22,526 [INFO] No motion detected — closing lid.
+2026-04-25 16:51:44,360 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 16:51:44,361 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 16:51:49,067 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:49,170 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:49,272 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:49,375 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:49,478 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:49,581 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:54,650 [INFO] No motion detected — closing lid.
+2026-04-25 16:51:56,554 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:56,657 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:56,759 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:56,862 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:56,965 [INFO] Motion detected — opening lid.
+2026-04-25 16:51:57,068 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:02,120 [INFO] No motion detected — closing lid.
+2026-04-25 16:52:16,894 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:16,997 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:17,100 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:17,203 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:22,216 [INFO] No motion detected — closing lid.
+2026-04-25 16:52:25,415 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:25,718 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:25,820 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:25,922 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:26,124 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:26,326 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:26,429 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:26,532 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:26,741 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:26,843 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:26,946 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:27,049 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:32,111 [INFO] No motion detected — closing lid.
+2026-04-25 16:52:39,755 [INFO] Motion detected — opening lid.
+2026-04-25 16:52:44,816 [INFO] No motion detected — closing lid.
+2026-04-25 16:56:56,610 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 16:56:56,611 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 16:56:57,925 [INFO] Motion detected — opening lid.
+2026-04-25 16:56:58,027 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:03,044 [INFO] No motion detected — closing lid.
+2026-04-25 16:57:06,806 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 16:57:07,809 [INFO] Serial connection closed. Goodbye!
+2026-04-25 16:57:36,810 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 16:57:36,811 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 16:57:40,847 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:40,950 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:41,052 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:41,154 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:41,255 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:41,357 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:41,660 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:41,762 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:41,863 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:41,964 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:42,066 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:42,167 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:42,873 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:42,975 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:43,177 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:43,279 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:43,380 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:43,482 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:43,583 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:43,786 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:43,887 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:43,989 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:44,090 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:44,192 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:44,293 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:44,395 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:44,496 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:44,598 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:44,700 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:49,748 [INFO] No motion detected — closing lid.
+2026-04-25 16:57:53,783 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:53,886 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:54,089 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:54,190 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:54,292 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:54,394 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:54,495 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:55,101 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:55,203 [INFO] Motion detected — opening lid.
+2026-04-25 16:57:55,304 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:00,344 [INFO] No motion detected — closing lid.
+2026-04-25 16:58:05,286 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:05,388 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:05,490 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:05,592 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:05,693 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:05,795 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:05,900 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,007 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,108 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,210 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,311 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,413 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,514 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,615 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,717 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,818 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:06,920 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,021 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,123 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,224 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,325 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,426 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,528 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,629 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,730 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,831 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:07,933 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:08,034 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:08,135 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:09,252 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 16:58:10,257 [INFO] Serial connection closed. Goodbye!
+2026-04-25 16:58:30,309 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 16:58:30,310 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 16:58:32,735 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:32,837 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:32,939 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,040 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,142 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,244 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,345 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,447 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,549 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,651 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,752 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,854 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:33,956 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:34,057 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:34,159 [INFO] Motion detected — opening lid.
+2026-04-25 16:58:39,203 [INFO] No motion detected — closing lid.
+2026-04-25 16:58:42,959 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 16:58:43,963 [INFO] Serial connection closed. Goodbye!
+2026-04-25 16:59:04,097 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 16:59:04,098 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 16:59:14,795 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:14,898 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:14,999 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,101 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,203 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,304 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,406 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,507 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,609 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,711 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,812 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:15,914 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:16,015 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:16,117 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:16,218 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:16,320 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:21,367 [INFO] No motion detected — closing lid.
+2026-04-25 16:59:24,093 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:24,195 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:24,297 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:24,398 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:24,500 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:24,602 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:24,703 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:24,805 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:24,906 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,007 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,109 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,210 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,312 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,413 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,515 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,616 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,718 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,819 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:25,921 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,022 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,124 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,225 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,327 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,428 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,530 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,632 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,733 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,835 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:26,936 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,037 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,138 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,239 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,341 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,442 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,543 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,645 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,746 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,848 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:27,949 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,050 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,152 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,253 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,355 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,456 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,558 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,659 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,761 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,862 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:28,964 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:29,065 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:29,167 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:29,370 [INFO] Motion detected — opening lid.
+2026-04-25 16:59:32,249 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 16:59:33,252 [INFO] Serial connection closed. Goodbye!
+2026-04-25 16:59:53,999 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 16:59:54,000 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 16:59:55,511 [INFO] Motion detected — opening lid.
+2026-04-25 17:00:00,538 [INFO] No motion detected — closing lid.
+2026-04-25 17:00:03,562 [INFO] Motion detected — opening lid.
+2026-04-25 17:00:04,570 [INFO] Motion detected — opening lid.
+2026-04-25 17:00:09,596 [INFO] No motion detected — closing lid.
+2026-04-25 17:00:13,624 [INFO] Motion detected — opening lid.
+2026-04-25 17:00:18,651 [INFO] No motion detected — closing lid.
+2026-04-25 17:00:27,457 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:00:28,461 [INFO] Serial connection closed. Goodbye!
+2026-04-25 17:08:26,239 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 17:08:26,240 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 17:08:31,692 [INFO] Motion detected — opening lid.
+2026-04-25 17:08:36,724 [INFO] No motion detected — closing lid.
+2026-04-25 17:08:40,861 [INFO] Motion detected — opening lid.
+2026-04-25 17:08:41,865 [INFO] Motion detected — opening lid.
+2026-04-25 17:08:46,882 [INFO] No motion detected — closing lid.
+2026-04-25 17:09:07,992 [INFO] Motion detected — opening lid.
+2026-04-25 17:09:13,021 [INFO] No motion detected — closing lid.
+2026-04-25 17:09:18,150 [INFO] Motion detected — opening lid.
+2026-04-25 17:09:19,157 [INFO] Motion detected — opening lid.
+2026-04-25 17:09:24,187 [INFO] No motion detected — closing lid.
+2026-04-25 17:09:49,797 [INFO] Motion detected — opening lid.
+2026-04-25 17:09:50,803 [INFO] Motion detected — opening lid.
+2026-04-25 17:09:55,828 [INFO] No motion detected — closing lid.
+2026-04-25 17:10:37,927 [INFO] Motion detected — opening lid.
+2026-04-25 17:10:38,933 [INFO] Motion detected — opening lid.
+2026-04-25 17:10:39,939 [INFO] Motion detected — opening lid.
+2026-04-25 17:10:40,945 [INFO] Motion detected — opening lid.
+2026-04-25 17:10:41,952 [INFO] Motion detected — opening lid.
+2026-04-25 17:10:42,959 [INFO] Motion detected — opening lid.
+2026-04-25 17:10:47,993 [INFO] No motion detected — closing lid.
+2026-04-25 17:15:04,556 [INFO] Motion detected — opening lid.
+2026-04-25 17:15:09,581 [INFO] No motion detected — closing lid.
+2026-04-25 17:16:55,468 [INFO] Motion detected — opening lid.
+2026-04-25 17:16:56,475 [INFO] Motion detected — opening lid.
+2026-04-25 17:17:01,503 [INFO] No motion detected — closing lid.
+2026-04-25 17:20:13,357 [INFO] Motion detected — opening lid.
+2026-04-25 17:20:14,363 [INFO] Motion detected — opening lid.
+2026-04-25 17:20:19,389 [INFO] No motion detected — closing lid.
+2026-04-25 17:22:12,219 [INFO] Motion detected — opening lid.
+2026-04-25 17:22:13,225 [INFO] Motion detected — opening lid.
+2026-04-25 17:22:14,147 [INFO] Motion detected — opening lid.
+2026-04-25 17:22:19,170 [INFO] No motion detected — closing lid.
+2026-04-25 17:22:54,722 [INFO] Motion detected — opening lid.
+2026-04-25 17:22:55,728 [INFO] Motion detected — opening lid.
+2026-04-25 17:23:00,754 [INFO] No motion detected — closing lid.
+2026-04-25 17:23:17,126 [INFO] Motion detected — opening lid.
+2026-04-25 17:23:19,137 [INFO] Motion detected — opening lid.
+2026-04-25 17:23:24,161 [INFO] No motion detected — closing lid.
+2026-04-25 17:23:34,407 [INFO] Motion detected — opening lid.
+2026-04-25 17:23:35,413 [INFO] Motion detected — opening lid.
+2026-04-25 17:23:40,438 [INFO] No motion detected — closing lid.
+2026-04-25 17:25:35,368 [INFO] Motion detected — opening lid.
+2026-04-25 17:25:36,372 [INFO] Motion detected — opening lid.
+2026-04-25 17:25:41,390 [INFO] No motion detected — closing lid.
+2026-04-25 17:28:23,437 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:28:24,441 [INFO] Serial connection closed. Goodbye!
+2026-04-25 17:29:02,263 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 17:29:02,264 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 17:29:40,546 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:29:41,551 [INFO] Serial connection closed. Goodbye!
+2026-04-25 17:29:50,952 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 17:29:50,953 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 17:30:10,304 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:30:11,309 [INFO] Serial connection closed. Goodbye!
+2026-04-25 17:30:31,363 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 17:30:31,364 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 17:30:48,311 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:30:49,318 [INFO] Serial connection closed. Goodbye!
+2026-04-25 17:32:17,398 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 17:32:17,400 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 17:32:47,739 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:32:48,744 [INFO] Serial connection closed. Goodbye!
+2026-04-25 17:33:11,502 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 17:33:11,504 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 17:33:37,061 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:33:38,066 [INFO] Serial connection closed. Goodbye!
+2026-04-25 17:34:12,552 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 17:34:12,553 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 17:35:30,331 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:35:31,336 [INFO] Serial connection closed. Goodbye!
+2026-04-25 17:35:53,001 [INFO] Connected to Arduino on /dev/ttyACM0 at 9600 baud.
+2026-04-25 17:35:53,002 [INFO] Auto Dustbin Controller started. Monitoring for motion...
+2026-04-25 17:36:04,964 [INFO] Shutting down. Closing lid and disconnecting...
+2026-04-25 17:36:05,969 [INFO] Serial connection closed. Goodbye!
